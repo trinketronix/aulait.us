@@ -1,0 +1,19 @@
+{
+   "music_sessions":[
+      {
+         "name":"DJ Erik",
+         "description":"Local DJ that performs latin techno, big beat & more",
+         "when":"The second Staurday at 5:00pm and the fourth Sunday of every month at noon",
+      },
+      {
+         "name":"Todd Salpen",
+         "description":"Local DJ that performs trance, techno, synthwave & more",
+         "when":"The first Staurday at 5:00pm and the third Sunday of every month at noon",
+      },
+      {
+         "name":"Youzar",
+         "description":"Local musician that performs ethnic & more",
+         "when":"The first Friday at 5:00pm and the third Saturday of every month at noon",
+      }
+   ]
+}

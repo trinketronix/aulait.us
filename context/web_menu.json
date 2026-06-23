@@ -1,0 +1,346 @@
+{
+   "menu":{
+      "category":{
+         "drinks":{
+            "daily_brews":[
+               {
+                  "name":"Espresso",
+                  "price":"$2.99"
+               },
+               {
+                  "name":"Machiato",
+                  "price":"$4.50"
+               },
+               {
+                  "name":"Cortado",
+                  "price":"$5.00"
+               },
+               {
+                  "name":"Drip Coffee",
+                  "price":{
+                     "medium":"$3.75",
+                     "large":"$4.75"
+                  }
+               },
+               {
+                  "name":"Red Eye",
+                  "price":{
+                     "medium":"$5.25",
+                     "large":"$6.00"
+                  }
+               },
+               {
+                  "name":"Americano",
+                  "price":{
+                     "medium":"$5.25",
+                     "large":"$6.00"
+                  }
+               },
+               {
+                  "name":"Flat White",
+                  "price":{
+                     "medium":"$5.75",
+                     "large":"$6.50"
+                  }
+               }
+            ],
+            "specialty_drinks":[
+               {
+                  "name":"Cappuccino",
+                  "price":{
+                     "medium":"$5.50",
+                     "large":"$6.25"
+                  }
+               },
+               {
+                  "name":"Café Au Lait",
+                  "price":{
+                     "medium":"$6.25",
+                     "large":"$6.75"
+                  }
+               },
+               {
+                  "name":"Hot Chocolate",
+                  "price":{
+                     "medium":"$5.25",
+                     "large":"$6.00"
+                  }
+               },
+               {
+                  "name":"Turkish Coffee",
+                  "price":{
+                     "medium":"$4.99",
+                     "large":"$9.99"
+                  }
+               },
+               {
+                  "name":"Tea",
+                  "price":{
+                     "medium":"$3.99",
+                     "large":"$9.99"
+                  }
+               },
+               {
+                  "name":"Latte",
+                  "price":{
+                     "medium":"$6.25",
+                     "large":"$7.25"
+                  }
+               },
+               {
+                  "name":"Café Nuage Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Mocha Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Matcha Latte",
+                  "price":{
+                     "medium":"$6.75",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Pistachio Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$8.50"
+                  }
+               },
+               {
+                  "name":"Spanish Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Miel Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Cookie Butter Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               }
+            ],
+            "refreshers":[
+               {
+                  "name":"Strawberry Splash",
+                  "price":"$6.99"
+               },
+               {
+                  "name":"Mango Glow",
+                  "price":"$6.99"
+               },
+               {
+                  "name":"Peach Drip",
+                  "price":"$6.99"
+               },
+               {
+                  "name":"Tropical Twist",
+                  "price":"$7.99"
+               }
+            ],
+            "smoothies":[
+               {
+                  "name":"Wild Berry",
+                  "price":"$7.50"
+               },
+               {
+                  "name":"Strawberry",
+                  "price":"$7.50"
+               },
+               {
+                  "name":"Mango",
+                  "price":"$7.50"
+               },
+               {
+                  "name":"Tropical",
+                  "price":"$8.20"
+               }
+            ],
+            "summer_specials":[
+               {
+                  "name":"Banana Pudding Latte",
+                  "price":{
+                     "medium":"$7.25",
+                     "large":"$7.99"
+                  }
+               },
+               {
+                  "name":"Blackberry Vanilla Latte",
+                  "price":{
+                     "medium":"$7.50",
+                     "large":"$8.25"
+                  }
+               },
+               {
+                  "name":"Coconut Mocha Latte",
+                  "price":{
+                     "medium":"$7.50",
+                     "large":"$8.25"
+                  }
+               }
+            ]
+         },
+         "dairy":{
+            "ice_cream":[
+               {
+                  "name":"Vanilla",
+                  "price":"$5.00"
+               },
+               {
+                  "name":"Chocolate",
+                  "price":"$5.00"
+               },
+               {
+                  "name":"Tiramisu",
+                  "price":"$6.00"
+               },
+               {
+                  "name":"Pistachio",
+                  "price":"$7.00"
+               },
+               {
+                  "name":"Biscoff",
+                  "price":"$7.00"
+               },
+               {
+                  "name":"Ashta",
+                  "price":"$7.00"
+               },
+               {
+                  "name":"Strawberry Cheesecake",
+                  "price":"$6.00"
+               }
+            ],
+            "milkshakes":[
+               {
+                  "name":"Vanilla",
+                  "price":"$8.00"
+               },
+               {
+                  "name":"Chocolate",
+                  "price":"$8.00"
+               },
+               {
+                  "name":"Tiramisu",
+                  "price":"$8.00"
+               },
+               {
+                  "name":"Pistachio",
+                  "price":"$9.00"
+               },
+               {
+                  "name":"Biscoff",
+                  "price":"$9.00"
+               },
+               {
+                  "name":"Ashta",
+                  "price":"$9.00"
+               },
+               {
+                  "name":"Strawberry",
+                  "price":"$9.00"
+               }
+            ],
+            "affogato":[
+               {
+                  "name":"Vanilla",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Chocolate",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Tiramisu",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Pistachio",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Biscoff",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Ashta",
+                  "price":"$7.99"
+               },
+               {
+                  "name":"Strawberry",
+                  "price":"$7.99"
+               }
+            ]
+         },
+         "food":{
+            "breakfast":[
+               {
+                  "name":"Croissant Egg & Cheese",
+                  "price":"$8.25"
+               },
+               {
+                  "name":"Croissant Bacon Egg & Cheese",
+                  "price":"$8.75"
+               },
+               {
+                  "name":"Croissant Deluxe",
+                  "price":"$9.50"
+               },
+               {
+                  "name":"Smoked Salmon Bagel",
+                  "price":"$10.99"
+               }
+            ],
+            "lunch":[
+               {
+                  "name":"Turkey & Cheese Panini",
+                  "price":"$8.75"
+               },
+               {
+                  "name":"Veggie Deluxe",
+                  "price":"$7.75"
+               },
+               {
+                  "name":"Caprese",
+                  "price":"$7.75"
+               }
+            ],
+            "crepes_and_sweet_treats":[
+               {
+                  "name":"Nutella Crepe",
+                  "price":"$9.99"
+               },
+               {
+                  "name":"Strawberry Delight Crepe",
+                  "price":"$10.99"
+               },
+               {
+                  "name":"Banana Bliss Crepe",
+                  "price":"$10.99"
+               },
+               {
+                  "name":"Dubai Strawberry Cup",
+                  "price":"$13.99"
+               }
+            ]
+         }
+      }
+   }
+}

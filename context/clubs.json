@@ -1,0 +1,47 @@
+{
+   "clubs":[
+      {
+         "name":"Ferrari Lovers",
+         "description":"People that enjoy coming to the coffee shop parking their nice ferraries on the parking lot and talk about the beauty behind the ferrari cars",
+         "when":"The first sunday of every other month at noon",
+         "months":[
+            "Feb",
+            "Apr",
+            "Jun",
+            "Aug",
+            "Oct",
+            "Dec"
+         ]
+      },
+      {
+         "name":"Developers",
+         "description":"People that enjoy coming to the coffee shop to code, do some programming, solve some hacking challenges, and talk about programming languages, algorithms, techniques, AI, and stuff just for fun",
+         "when":"the second wednesday of each month at 6:00pm"
+      },
+      {
+         "name":"Pokemon",
+         "description":"People that enjoy coming to the coffee shop to trade cards, play all kinds of pokemon games together",
+         "when":"Every Saturday at noon"
+      },
+      {
+         "name":"Magic",
+         "description":"People that enjoy coming to the coffee shop to trade cards, play all kinds of magic games together",
+         "when":"Every other Saturday at 5:00pm"
+      },
+      {
+         "name":"Skateboard",
+         "description":"People that enjoy coming to the coffee shop and use the parking lot to skate and do some tricks and relax too",
+         "when":"Every third saturday of a month at noon"
+      },
+      {
+         "name":"Night Life",
+         "description":"People that enjoy coming to the coffee shop to talk and chat about the best night clubs in the area",
+         "when":"Every other Friday at 5:00pm"
+      },
+      {
+         "name":"Chess Masters",
+         "description":"People that enjoy coming to the coffee shop to talk and practice some friendly chess matches",
+         "when":"Every saturday at noon"
+      }
+   ]
+}
